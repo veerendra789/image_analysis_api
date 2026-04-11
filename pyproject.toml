@@ -10,6 +10,10 @@ testpaths = [
   "tests",
 ]
 python_files = ["test_*.py"]
+asyncio_default_fixture_loop_scope = "function"
+filterwarnings = [
+  "ignore:Failed to initialize NumPy:UserWarning",
+]
 
 [tool.black]
 line-length = 88
