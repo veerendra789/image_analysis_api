@@ -156,7 +156,7 @@ restart them if necessary.
 - `POST /analyze-image` – Accepts an image URL or base64-encoded content, enforces rate limiting, checks cache, and either returns a cached result or enqueues a background job.
 - `GET /analysis-status/{job_id}` – Returns the status and (if available) result for a previously submitted analysis job.
 
-See `docs/api-examples.md` for detailed request/response examples.
+See `docs/api-examples.md` for detailed request/response examples.![alt text](image.png)
 
 ## Rate Limiting
 

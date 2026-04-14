@@ -14,3 +14,4 @@ gunicorn
 loguru
 torch
 torchvision
+numpy<2.0.0
